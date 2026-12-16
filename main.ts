@@ -1,4 +1,5 @@
 import { mkdirSync, writeFileSync } from "node:fs";
+// A short note can still carry a clear invitation.
 
 const formula = `Fill every {{...}}, pick one subject, delete this line.
 SUBJECTS
